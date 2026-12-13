@@ -1,4 +1,4 @@
-# Strontium
+﻿# Strontium
 
 **Minecraft 1.8.9 一体化启动器** —— 单文件、开箱即用，自带实例、账号与注入。
 
@@ -46,7 +46,7 @@
 设置              外观 / AdOverlay / 一键卸载 / 关于
 ```
 
-首次启动会在 `%LOCALAPPDATA%` 下释放游戏实例（约 200 MB），耗时几秒。
+首次启动会在 `C:\Users\<你的用户名>\AppData\Local` 下释放游戏实例（约 200 MB），耗时几秒。
 
 ## 设置面板
 
@@ -63,12 +63,16 @@
 
 ## 数据目录
 
+全部位于 `C:\Users\<你的用户名>\AppData\Local` 下：
+
 ```
-%LOCALAPPDATA%\SlinkyLauncher\game\    游戏实例（mods / config / natives / 版本文件）
-%LOCALAPPDATA%\SlinkyLauncher\*.ini    启动器配置（内存、背景、账号）
-%LOCALAPPDATA%\SlinkyBundle\           运行时组件（可安全删除，自动重建）
-%LOCALAPPDATA%\StrontiumTools\         附带工具
+SlinkyLauncher\game\     游戏实例（mods / config / natives / 版本文件）
+SlinkyLauncher\*.ini     启动器配置（内存、背景、账号）
+SlinkyBundle\            运行时组件（可安全删除，启动时自动重建）
+StrontiumTools\          附带工具
 ```
+
+设置里的「一键卸载」会清理这些位置，也可以手动删除。
 
 ## 常见问题
 
@@ -82,7 +86,7 @@
 令牌过期。点「登录微软账号」重新登录，或用 PCL 启动一次游戏后点「从 PCL 导入令牌」。
 
 **注入失败 / 注入后无反应**
-多为杀毒软件拦截运行时组件。把 `%LOCALAPPDATA%\SlinkyBundle` 加入杀软排除项。
+多为杀毒软件拦截运行时组件。把 `C:\Users\<你的用户名>\AppData\Local\SlinkyBundle` 加入杀软排除项。
 
 **注入后游戏崩溃**
 注入时机过早。启动器已内置「等主菜单加载完成」的逻辑；若仍出现，检查是否手动重复注入。
@@ -113,3 +117,4 @@
 ---
 
 **Strontium** · Minecraft 1.8.9 Launcher · [GitHub](https://github.com/guangdaomayi/Strontium)
+
