@@ -14,9 +14,9 @@
 
 | 模块 | 说明 |
 | --- | --- |
-| **单文件** | 只有一个 `Strontium.exe`（326 MB），双击即用，无需安装 |
+| **单文件** | 只有一个 `Strontium.exe`（210 MB），双击即用，无需安装 |
 | **全内置** | 游戏实例 + 48 个依赖库 + 722 个游戏资源（音效/材质）全部内嵌，首次运行自动释放 |
-| **开箱即用** | 自带 1.8.9 Forge + OptiFine 实例（17 个 mod、natives、版本 jar） |
+| **开箱即用** | 自带 1.8.9 Forge + OptiFine 实例（15 个 mod、natives、版本 jar） |
 | **双账号** | 离线（自定义昵称）/ 微软正版（设备码登录）；支持从 PCL 导入令牌 |
 | **一键注入** | 「启动 + 注入」自动等主菜单加载完成再注入，不必手动掐时间 |
 | **内存分配** | 自动 / 自定义滑条，三段式占用条（已用 / 分配 / 空闲），实时刷新 |
@@ -49,11 +49,11 @@
 设置              外观 / AdOverlay / 运行环境 / 一键卸载 / 关于
 ```
 
-首次运行会自动释放（约 5~10 秒）：
+首次运行会自动释放（约 3~5 秒）：
 
 | 内容 | 位置 | 大小 |
 | --- | --- | --- |
-| 游戏实例（mods / config / natives / 版本文件） | `%LOCALAPPDATA%\SlinkyLauncher\game` | 200 MB |
+| 游戏实例（mods / config / natives / 版本文件） | `%LOCALAPPDATA%\SlinkyLauncher\game` | 35 MB |
 | 48 个依赖库（Forge / Scala / asm 等） | `C:\mc\.minecraft\libraries` | 47 MB |
 | 722 个游戏资源（音效 / 材质 / 语言） | `C:\mc\.minecraft\assets` | 102 MB |
 
@@ -127,4 +127,5 @@ C:\mc\.minecraft\assets\               游戏资源
 ---
 
 **Strontium** · Minecraft 1.8.9 Launcher · [GitHub](https://github.com/guangdaomayi/Strontium)
+
 
