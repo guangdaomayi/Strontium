@@ -30,17 +30,14 @@
 
 ## 下载与安装
 
-GitHub 单文件上限 100 MB，因此发布文件以**分卷**形式提供，请下载全部分卷后合并。
+前往 **[Releases](../../releases/latest)** 下载，两种任选其一：
 
-### 方式一：安装版
+| 文件 | 说明 |
+| --- | --- |
+| **Strontium-Setup.exe** | 安装版：选择安装目录、创建快捷方式、带卸载程序 |
+| **Strontium.exe** | 免安装版：双击即用 |
 
-1. 下载 `Strontium-Setup.exe.001` / `.002` / `.003` 三个分卷
-2. 放进同一个文件夹，双击 `合并分卷.bat`（或手动执行 `copy /b 分卷.001+分卷.002+分卷.003 Strontium-Setup.exe`）
-3. 运行合并出来的 `Strontium-Setup.exe`
-
-### 方式二：免安装版
-
-同样下载 `Strontium.exe.001~003` 后用 `合并分卷.bat` 合并，双击 `Strontium.exe` 即可。
+> 若你的网络无法直接下载大文件，`release/` 目录下另附分卷版本与 `合并分卷.bat`。
 ## 安装
 
 1. 下载 `Strontium-Setup.exe`
@@ -102,4 +99,5 @@ AdOverlay         附带工具，点标题栏按钮启动
 ---
 
 **Strontium** · Minecraft 1.8.9 Launcher
+
 
