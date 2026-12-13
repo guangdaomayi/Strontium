@@ -2,13 +2,16 @@
 *.exe
 *.pdb
 *.obj
+*.bin
+*.enc
 
-# 大文件走 Release，不进仓库
+# 大文件走 Release
 *.zip
 *.7z
 *.rar
+*.0*
 
-# 本地配置
+# 本地配置与日志
 launcher.ini
 account.ini
 token.txt
@@ -18,7 +21,3 @@ token.txt
 Thumbs.db
 desktop.ini
 .DS_Store
-
-# Release 分卷不进 git
-release/*.0*
-
