@@ -1,0 +1,95 @@
+STRONTIUM PROPRIETARY LICENSE
+Version 1.0 — 13 December 2026
+
+Copyright (c) 2026 Hiroshima (争渡). All rights reserved.
+Project: Strontium (the "Software")
+
+================================================================
+THIS IS NOT AN OPEN-SOURCE LICENSE.
+No rights are granted except those expressly stated below.
+================================================================
+
+1. NO LICENSE GRANTED
+
+   The Software is proprietary. All rights, title and interest in and to
+   the Software, including all intellectual property rights, remain the
+   exclusive property of the copyright holder. Nothing in this document
+   shall be construed as granting, by implication, estoppel or otherwise,
+   any license or right other than the limited permission in Section 2.
+
+2. LIMITED PERMISSION
+
+   You are permitted solely to:
+   (a) download the official, unmodified binary distribution; and
+   (b) run it for your own personal, non-commercial use.
+
+3. PROHIBITED ACTS
+
+   You must NOT, in whole or in part:
+   (a) copy, reproduce, mirror, redistribute, publish, upload, sublicense,
+       sell, rent, lease, lend or otherwise transfer the Software or any
+       part of it, or make it available to any third party;
+   (b) modify, adapt, translate, port, patch, or create derivative works
+       based on the Software, including any modification of the embedded
+       components, configuration, branding, or user interface;
+   (c) reverse engineer, decompile, disassemble, unpack, deobfuscate,
+       or otherwise attempt to derive the source code, algorithms or
+       internal structure of the Software, except to the extent such
+       restriction is expressly prohibited by applicable law;
+   (d) remove, obscure or alter any copyright notice, license notice,
+       author attribution, or branding contained in the Software;
+   (e) use the Software, or any part of it, for commercial purposes,
+       including selling, paid distribution, or bundling it into a
+       commercial product or service;
+   (f) re-upload the Software or its components under any other name,
+       repository, or license.
+
+4. NO SOURCE CODE
+
+   No source code is provided and none will be provided. Access to any
+   repository, release page, or documentation does not grant any right
+   to the source code or to create derivative works.
+
+5. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+   NON-INFRINGEMENT. THE COPYRIGHT HOLDER DOES NOT WARRANT THAT THE
+   SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+6. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+
+   Any breach of this license immediately and automatically terminates
+   the permission granted in Section 2. Upon termination you must cease
+   all use of the Software and delete all copies in your possession.
+
+8. RESERVATION
+
+   The copyright holder reserves the right to change the terms of this
+   license for future releases, and to grant individual written
+   permissions that override the terms above.
+
+================================================================
+中文摘要（仅供参考，以英文条款为准）
+
+  · 本软件为专有软件，不属于开源软件。
+  · 仅允许：下载官方原版并用于个人非商业用途。
+  · 禁止：复制、转载、再发布、售卖、二次修改、反编译、脱壳、
+          去除署名或品牌、改名后重新上传、商用或捆绑销售。
+  · 不提供源代码，也不会提供。
+  · 软件按"现状"提供，作者不承担任何明示或默示担保及连带责任。
+  · 违反上述任一条款，授权立即自动终止。
+
+  如需转载、二次开发或商业合作，必须事先取得作者的书面许可。
+================================================================
+
+Contact / 授权申请: open an issue on the repository, or reach the author
+through the contact listed in the README.
