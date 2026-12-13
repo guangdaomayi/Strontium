@@ -1,4 +1,4 @@
-# Strontium
+﻿# Strontium
 
 **Minecraft 1.8.9 一体化启动器** —— 单文件、开箱即用，自带实例、依赖库、游戏资源、账号与注入。
 
@@ -100,8 +100,6 @@ C:\mc\.minecraft\assets\               游戏资源
 **注入后游戏崩溃**
 注入时机过早。启动器已内置「等主菜单加载完成」的逻辑；若仍出现，检查是否手动重复注入。
 
-**视角转不动 / 手感忽快忽慢**
-1.8.9 用的是 LWJGL2，本身没有 raw input 支持。检查 `mods` 目录里是否有重复的输入类 mod（如 `InputFix` + `RawInputCore` 同时存在会冲突）。
 
 **自定义内存滑到最右，占用条却没满**
 占用条按「已用 + 分配」堆叠绘制，分配值接近物理总量时会自然填满，属正常表现。
@@ -129,3 +127,4 @@ C:\mc\.minecraft\assets\               游戏资源
 ---
 
 **Strontium** · Minecraft 1.8.9 Launcher · [GitHub](https://github.com/guangdaomayi/Strontium)
+
